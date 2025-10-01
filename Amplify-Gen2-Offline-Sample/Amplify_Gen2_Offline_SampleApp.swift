@@ -6,27 +6,31 @@
 //
 
 import SwiftUI
-import SwiftData
+import Amplify
+import AWSAPIPlugin
 
 @main
 struct Amplify_Gen2_Offline_SampleApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
+    
+    init() {
+        
+         configureAmplify()
+    }
 
     var body: some Scene {
         WindowGroup {
             ContentView()
         }
-        .modelContainer(sharedModelContainer)
+    }
+    
+    private func configureAmplify() {
+        let awsApiPlugin = AWSAPIPlugin(modelRegistration: AmplifyModels())
+                do {
+                    try Amplify.add(plugin: awsApiPlugin)
+                    try Amplify.configure(with: .amplifyOutputs)
+                    print("Initialized Amplify");
+                } catch {
+            print("Failed to configure Amplify: \(error)")
+        }
     }
 }

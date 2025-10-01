@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		488708612E8DA1610002F9D7 /* AWSAPIPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = 488708602E8DA1610002F9D7 /* AWSAPIPlugin */; };
+		488708632E8DA1610002F9D7 /* Amplify in Frameworks */ = {isa = PBXBuildFile; productRef = 488708622E8DA1610002F9D7 /* Amplify */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		488708442E8D895C0002F9D7 /* Amplify-Gen2-Offline-Sample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Amplify-Gen2-Offline-Sample.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				488708612E8DA1610002F9D7 /* AWSAPIPlugin in Frameworks */,
+				488708632E8DA1610002F9D7 /* Amplify in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = "Amplify-Gen2-Offline-Sample";
 			packageProductDependencies = (
+				488708602E8DA1610002F9D7 /* AWSAPIPlugin */,
+				488708622E8DA1610002F9D7 /* Amplify */,
 			);
 			productName = "Amplify-Gen2-Offline-Sample";
 			productReference = 488708442E8D895C0002F9D7 /* Amplify-Gen2-Offline-Sample.app */;
@@ -94,6 +103,9 @@
 			);
 			mainGroup = 4887083B2E8D895C0002F9D7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4887085B2E8D95D40002F9D7 /* XCRemoteSwiftPackageReference "amplify-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 488708452E8D895C0002F9D7 /* Products */;
 			projectDirPath = "";
@@ -320,6 +332,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4887085B2E8D95D40002F9D7 /* XCRemoteSwiftPackageReference "amplify-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aws-amplify/amplify-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.51.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		488708602E8DA1610002F9D7 /* AWSAPIPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4887085B2E8D95D40002F9D7 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSAPIPlugin;
+		};
+		488708622E8DA1610002F9D7 /* Amplify */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4887085B2E8D95D40002F9D7 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = Amplify;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4887083C2E8D895C0002F9D7 /* Project object */;
 }
