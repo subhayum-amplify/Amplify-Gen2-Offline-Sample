@@ -206,20 +206,6 @@ open Amplify-Gen2-Offline-Sample.xcodeproj
 - Test offline functionality thoroughly
 - Ensure backward compatibility
 
-
-
-## 🙏 Acknowledgments
-
-- **AWS Amplify Team**: For the excellent Gen2 framework
-- **Apple**: For SwiftUI and iOS development tools
-- **Community**: For feedback and contributions
-
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/yourusername/ios-offline-todo-amplify/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/ios-offline-todo-amplify/discussions)
-- **Documentation**: [Setup Guide](SETUP.md) | [Architecture](ARCHITECTURE.md)
-
 ## 🔗 Related Projects
 
 - [AWS Amplify Documentation](https://docs.amplify.aws/gen2/)
